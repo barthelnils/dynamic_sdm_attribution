@@ -1,0 +1,32 @@
+{
+  "ANN": {
+    "hidden_layers": [
+      128,
+      64
+    ],
+    "l1": 0.001,
+    "dropout": 0.1,
+    "learning_rate": 0.001,
+    "batch_size": 2048
+  },
+  "MaxEnt": {
+    "betamultiplier": 2.0,
+    "linear": true,
+    "quadratic": true,
+    "hinge": false,
+    "product": false,
+    "threshold": false,
+    "autofeature": false
+  },
+  "XGBoost": {
+    "max_depth": 3,
+    "learning_rate": 0.03,
+    "n_estimators": 300,
+    "subsample": 0.8,
+    "colsample_bytree": 0.8,
+    "reg_lambda": 5.0,
+    "reg_alpha": 0.1,
+    "min_child_weight": 1.0,
+    "gamma": 0.0
+  }
+}
